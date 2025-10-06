@@ -3,9 +3,18 @@ class Employee {
         this.name = name;
         this.department = department;
     }
-    discribe() {
+    describe() {
         return `${this.name} works in the ${this.department} department` 
     }
 }
 //let emp1 = new Employee("Sara", "IT")
-//console.log(emp1.discribe())
+//console.log(emp1.describe())
+class Manger extends Employee {
+    constructor(name, department, teamSize) {
+        super(name, department);
+        this.teamSize = teamSize;
+    }
+    describe(){
+
+    }
+}
