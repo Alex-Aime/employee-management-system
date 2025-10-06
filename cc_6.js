@@ -27,3 +27,17 @@ let emp4 = new Employee("Leah", "Sales")
 let man1 = new Manager("Barbra", "Accounting", 10)
 let man2 = new Manager("Ash", "IT", 22)
 let man3 = new Manager("Gary", "Front Desk", 14)
+
+class Company {
+    constructor() {
+        this.employees = [];
+    }
+    addEmployee(employee) {
+        this.employees.push(employee);
+    }
+    listEmloyee() {
+        this.employees.forEach(emp => console.log(emp.describe()))
+
+    }
+
+}
