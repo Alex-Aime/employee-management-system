@@ -35,9 +35,20 @@ class Company {
     addEmployee(employee) {
         this.employees.push(employee);
     }
-    listEmloyee() {
-        this.employees.forEach(emp => console.log(emp.describe()))
+    listEmployees() {
+        this.employees.forEach(emp => {console.log(emp.describe())})
 
     }
 
 }
+let theCompany = new Company()
+
+theCompany.addEmployee(emp1)
+theCompany.addEmployee(emp2)
+theCompany.addEmployee(emp3)
+theCompany.addEmployee(emp4)
+theCompany.addEmployee(man1)
+theCompany.addEmployee(man2)
+theCompany.addEmployee(man3)
+
+theCompany.listEmployees()
