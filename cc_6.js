@@ -26,7 +26,7 @@ let emp4 = new Employee("Leah", "Sales")
 
 let man1 = new Manager("Barbra", "Accounting", 10)
 let man2 = new Manager("Ash", "IT", 22)
-let man3 = new Manager("Gary", "Front Desk", 14)
+let man3 = new Manager("Gary", "Front Desk", 14) 
 
 class Company {
     constructor() {
@@ -42,6 +42,7 @@ class Company {
 
 }
 let theCompany = new Company()
+
 
 theCompany.addEmployee(emp1)
 theCompany.addEmployee(emp2)
