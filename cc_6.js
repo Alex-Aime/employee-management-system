@@ -9,12 +9,21 @@ class Employee {
 }
 //let emp1 = new Employee("Sara", "IT")
 //console.log(emp1.describe())
-class Manger extends Employee {
+class Manager extends Employee {
     constructor(name, department, teamSize) {
         super(name, department);
         this.teamSize = teamSize;
     }
     describe(){
+        return `${this.name} manages the ${this.department} department with ${this.teamSize} people`
 
     }
 }
+let emp1 = new Employee("Sara", "IT")
+let emp2 = new Employee("Jacob", "Accounting")
+let emp3 = new Employee("Tim", "Front Desk")
+let emp4 = new Employee("Leah", "Sales")
+
+let man1 = new Manager("Barbra", "Accounting", 10)
+let man2 = new Manager("Ash", "IT", 22)
+let man3 = new Manager("Gary", "Front Desk", 14)
